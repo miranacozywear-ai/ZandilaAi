@@ -1,6 +1,6 @@
 {
-  "name": "Nova AI",
-  "short_name": "Nova AI",
+  "name": "Zandila AI",
+  "short_name": "Zandila AI",
   "description": "Asisten AI suara, kamera live, dan inventori bisnis.",
   "start_url": "/",
   "scope": "/",
@@ -11,9 +11,9 @@
   "theme_color": "#eef0ff",
   "icons": [
     {
-      "src": "/nova-icon.svg?v=3",
+      "src": "/zandila-logo.png?v=1",
       "sizes": "any",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]

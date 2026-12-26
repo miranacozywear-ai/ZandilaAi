@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Nova AI</title>
+  <title>Zandila AI</title>
   <link rel="manifest" href="./manifest.webmanifest?v=3">
-  <link rel="icon" type="image/svg+xml" href="./nova-icon.svg?v=3">
-  <link rel="shortcut icon" type="image/svg+xml" href="./nova-icon.svg?v=3">
-  <link rel="apple-touch-icon" href="./nova-icon.svg?v=3">
+  <link rel="icon" type="image/png" href="./zandila-logo.png?v=1">
+  <link rel="shortcut icon" type="image/png" href="./zandila-logo.png?v=1">
+  <link rel="apple-touch-icon" href="./zandila-logo.png?v=1">
   <meta name="theme-color" content="#eef0ff">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="Nova AI">
+  <meta name="apple-mobile-web-app-title" content="Zandila AI">
   <script src="./config.js"></script>
   <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("./sw.js").catch(function(){});});}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1535,9 +1535,9 @@
 </head>
 <body>
 <!-- Luxury Ambient Splash -->
-<div id="startup" role="status" aria-label="Memuat Nova AI">
+<div id="startup" role="status" aria-label="Memuat Zandila AI">
   <div class="startup-orb" aria-hidden="true"></div>
-  <div class="startup-title">Nova AI</div>
+  <div class="startup-title">Zandila AI</div>
   <div class="startup-track" aria-hidden="true"><i></i></div>
 </div>
 <script>(function(){var start=Date.now(),done=false;function finish(){if(done)return;done=true;setTimeout(function(){var e=document.getElementById('startup');if(!e)return;e.classList.add('leaving');setTimeout(function(){e.hidden=true;},360);},Math.max(0,520-(Date.now()-start)));}window.zandilaStartupDone=finish;var el=document.getElementById('startup');if(el)el.onclick=finish;setTimeout(finish,5000);})();</script>
@@ -1550,7 +1550,7 @@
     <div class="side-inner">
       <div class="sidebar-head">
         <div class="brand">
-          <strong>Nova AI</strong>
+          <strong>Zandila AI</strong>
         </div>
         <button class="icon-btn" type="button" id="closeSide" aria-label="Lipat sidebar" title="Lipat sidebar">
           <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M9 4v16"/></svg>
@@ -1587,7 +1587,7 @@
           <span class="side-symbol" aria-hidden="true">
             <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg>
           </span>
-          <span>Tentang Nova AI</span>
+          <span>Tentang Zandila AI</span>
         </button>
       </div>
 
@@ -1639,9 +1639,9 @@
         <button type="button" class="icon-btn collapsed-only" id="quickNew" title="Percakapan baru" aria-label="Percakapan baru">
           <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
         </button>
-        <span class="header-brand collapsed-only">Nova AI</span>
+        <span class="header-brand collapsed-only">Zandila AI</span>
         <button type="button" class="mobile-model-pill" id="mobileModelBtn" aria-label="Pilih model kecerdasan">
-          <strong>Nova AI</strong>
+          <strong>Zandila AI</strong>
           <span class="mm-name" id="mobileModelName">Otomatis</span>
           <span class="mm-dot" aria-hidden="true"></span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
@@ -1708,10 +1708,10 @@
         <form id="chatForm" class="dock">
           <div class="dock-inner">
             <!-- Docked Real-Time Voice Conversation Panel (seamlessly attached above composer) -->
-            <section id="voiceOverlay" hidden aria-label="Mode obrolan suara Nova AI">
+            <section id="voiceOverlay" hidden aria-label="Mode obrolan suara Zandila AI">
               <div class="voice-bg-fx" aria-hidden="true"></div>
               <div class="voice-head">
-                <button type="button" class="voice-meta" id="voiceOrb" title="Ketuk untuk berbicara atau memotong suara Nova AI">
+                <button type="button" class="voice-meta" id="voiceOrb" title="Ketuk untuk berbicara atau memotong suara Zandila AI">
                   <span class="voice-state-ico" id="voiceStateIcon" aria-hidden="true"></span>
                   <span class="voice-speaker" id="voiceSpeaker">Anda</span>
                   <span class="voice-time" id="voiceTime"></span>
@@ -1719,7 +1719,7 @@
                 </button>
                 <div class="voice-bar-actions">
                   <button type="button" class="voice-ctl-btn" id="voicePauseBtn" aria-pressed="false" title="Bisukan mikrofon" aria-label="Bisukan mikrofon"></button>
-                  <button type="button" class="voice-ctl-btn" id="voiceMuteBtn" aria-pressed="false" title="Bisukan suara Nova AI" aria-label="Bisukan suara Nova AI"></button>
+                  <button type="button" class="voice-ctl-btn" id="voiceMuteBtn" aria-pressed="false" title="Bisukan suara Zandila AI" aria-label="Bisukan suara Zandila AI"></button>
                   <button type="button" class="voice-ctl-btn" id="voiceCamBtn" aria-pressed="false" title="Nyalakan kamera live" aria-label="Nyalakan kamera live">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3.5"/></svg>
                   </button>
@@ -1767,7 +1767,7 @@
                     </div>
                     <div class="voice-pop-foot">
                       <button type="button" class="ghost" id="voiceAutoReadBtn" aria-pressed="true">Auto-baca: Aktif</button>
-                      <button type="button" class="ghost" id="voiceWakeBtn" aria-pressed="false" title="Siaga kata bangun Halo Nova (cocok di laptop)">Siaga: Mati</button>
+                      <button type="button" class="ghost" id="voiceWakeBtn" aria-pressed="false" title="Siaga kata bangun Halo Zandila (cocok di laptop)">Siaga: Mati</button>
                       <button type="button" class="ghost" id="voiceFeedbackBtn" title="Lapor bug atau saran">Feedback</button>
                       <button type="button" class="ghost" id="voiceCloseBtn" title="Tutup pengaturan">Selesai</button>
                     </div>
@@ -1807,7 +1807,7 @@
               </div>
               <input type="file" id="fileInput" multiple accept=".csv,.txt,.xlsx,.pdf,.jpg,.jpeg,.png,.webp" hidden>
               <label class="sr" for="question">Pertanyaan</label>
-              <textarea id="question" rows="1" maxlength="4000" placeholder="Tanya apa saja" autocomplete="off"></textarea>
+              <textarea id="question" rows="1" maxlength="20000" placeholder="Tanya apa saja" autocomplete="off"></textarea>
               <div class="controls">
                 <button type="button" id="attachBtn" title="Lampirkan gambar, PDF, Excel, CSV atau TXT (tarik &amp; lepas atau Ctrl+V)" aria-label="Lampirkan berkas">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
@@ -1826,7 +1826,7 @@
                 <button type="button" class="voice-icon-btn" id="micBtn" title="Dikte suara bahasa Indonesia" aria-label="Dikte suara">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
                 </button>
-                <button type="button" class="voice-icon-btn" id="voiceCallBtn" title="Mode obrolan suara real-time dengan Nova AI" aria-label="Mode obrolan suara">
+                <button type="button" class="voice-icon-btn" id="voiceCallBtn" title="Mode obrolan suara real-time dengan Zandila AI" aria-label="Mode obrolan suara">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4M6 6v12M10 3v18M14 8v8M18 5v14M22 10v4"/></svg>
                 </button>
                 <button class="send" id="send" type="submit" title="Kirim pesan" aria-label="Kirim pesan">
@@ -1842,7 +1842,7 @@
                 <span id="kpiStripText">Memuat ringkasan stok…</span>
               </button>
             </div>
-            <div class="foot" id="status" role="status">Nova AI · Menyiapkan sesi…</div>
+            <div class="foot" id="status" role="status">Zandila AI · Menyiapkan sesi…</div>
           </div>
         </form>
       </div>
@@ -1901,7 +1901,7 @@
 </dialog>
 
 <dialog id="webConnectDialog" style="max-width:min(520px,calc(100vw - 24px));">
-  <h2 style="margin:0 0 6px;">Sambungan Server Nova AI</h2>
+  <h2 style="margin:0 0 6px;">Sambungan Server Zandila AI</h2>
   <p class="hint" style="margin:0 0 14px;">Hubungkan tampilan web ini ke <strong>Vercel API (<code>/api/zandila</code>)</strong> agar bebas jeda cold start, atau ke Web App Google Apps Script (<code>/exec</code>).</p>
   <div class="connect-fields">
     <label class="connect-field">
@@ -2161,7 +2161,7 @@
     'Ada laporan yang perlu kita siapkan?',
     'Butuh bantuan cek stok atau restock?',
     'Mau pantau barang terlaris hari ini?',
-    'Ada yang bisa Nova AI bantu hari ini?'
+    'Ada yang bisa Zandila AI bantu hari ini?'
   ];
   function playWelcomeTyping(){
     const el=$('welcomeHeading');if(!el)return;
@@ -3158,7 +3158,7 @@
     let ny=fy+12;
     noteLines.forEach(s=>{ctx.fillText(s,hx,ny);ny+=17;});
     ctx.textAlign='right';ctx.fillStyle='#9b9589';font(11.5,'600');
-    ctx.fillText('Nova AI',hx+inner,fy+12);
+    ctx.fillText('Zandila AI',hx+inner,fy+12);
     ctx.textAlign='left';
     return canvas;
   }
@@ -3282,7 +3282,7 @@
     font(12,'400');ctx.fillStyle='#767065';
     let ny=fy+12;noteLines.forEach(l=>{ctx.fillText(l,hx,ny);ny+=17;});
     ctx.textAlign='right';ctx.fillStyle='#9b9589';font(11.5,'600');
-    ctx.fillText((layout.textOnly?'':layout.detailCount.toLocaleString('id-ID')+' baris  •  ')+'Nova AI',hx+inner,fy+12);
+    ctx.fillText((layout.textOnly?'':layout.detailCount.toLocaleString('id-ID')+' baris  •  ')+'Zandila AI',hx+inner,fy+12);
     ctx.textAlign='left';
     return canvas;
   }
@@ -3557,7 +3557,7 @@
     document.querySelectorAll('.suggestion').forEach(b=>b.disabled=disabled);
     const modeLabel=opAllowed?'Pemilik':isOwner?'Pemilik · Baca saja':'Akses publik';
     $('status').textContent=s.busy?'Sedang diproses · percakapan baru tetap bisa dibuka':s.readingFile?'Membaca lampiran…':
-      'Nova AI · '+modeLabel+(s.elapsed?' · '+s.elapsed+' dtk':'');
+      'Zandila AI · '+modeLabel+(s.elapsed?' · '+s.elapsed+' dtk':'');
     if(typeof syncVoiceBusy==='function')syncVoiceBusy();
     syncSendReady();syncFileContext();renderHistory();
   }
@@ -3612,7 +3612,7 @@
       if(j.ignored||t.job!==j)continue;
       slots35++;j.sent=true;
       const runAI=req.useAI!==false&&(req.useAI===true||isGeminiMode());
-      j.text.textContent=runAI?('Menganalisis · '+activeModelLabel()+' ('+THINK_META[selectedThinking].label+')…'):'Menghitung di server Nova AI…';
+      j.text.textContent=runAI?('Menganalisis · '+activeModelLabel()+' ('+THINK_META[selectedThinking].label+')…'):'Menghitung di server Zandila AI…';
       renderHistory();
       const admin=!req.attachment&&admin35(q);
       let finished=false;
@@ -3630,7 +3630,7 @@
               if(!admin)retry35(response,j);scrollBottom();return;
             }
             if(admin){
-              const {response}=assistant();add(response,'h2','Administrator Nova AI');
+              const {response}=assistant();add(response,'h2','Administrator Zandila AI');
               if(data.id)renderOperatorDraft(response,data);else add(response,'p',data.clarification,'summary');
               scrollBottom();return;
             }
@@ -3693,7 +3693,7 @@
   $('aboutCreator').onclick=()=>{if(s.busy||s.readingFile)return;closeMobile();send({question:'Siapa pembuat sistem Zandila AI?',useAI:false,action:''});};
   function creatorCard(parent,profile){
     const c=add(parent,'div',undefined,'creator-card'),img=node('img');img.src=creatorPhoto;img.alt='Portrait Adam Putra Aryadi';c.append(img);
-    const copy=add(c,'div');add(copy,'strong',profile.name);add(copy,'div',profile.role,'creator-role');add(copy,'div','Nova AI','creator-label');
+    const copy=add(c,'div');add(copy,'strong',profile.name);add(copy,'div',profile.role,'creator-role');add(copy,'div','Zandila AI','creator-label');
   }
   function drawDashGroup(parent,g){
     if(!g||g.unavailable){add(parent,'p','Data sumber belum bisa dibaca. Coba muat ulang.','hint');return;}
@@ -3989,7 +3989,7 @@
     const payload={question:q,useAI:isGeminiMode(),pendingId:s.pendingId||''};
     if(s.lastResult&&s.lastResult.dataset)payload.previousDataset=s.lastResult.dataset;
     try{
-      const turns=[...$('thread').querySelectorAll('.turn')].slice(-6).map(el=>{
+      const turns=[...$('messages').querySelectorAll('.turn')].slice(-6).map(el=>{
         const isUser=el.classList.contains('user');
         let raw='';
         if(isUser){
@@ -4221,7 +4221,7 @@
     if(!data.noContext&&!data.retryable&&!data.general)s.lastResult=data;
     const {response}=assistant();
     if(Array.isArray(data.results)&&data.results.length){
-      add(response,'h2',data.title||'Analisis Nova AI');
+      add(response,'h2',data.title||'Analisis Zandila AI');
       if(data.compact&&!autoImage)filters352(response,data);
       if(data.narrative)renderMarkdown(response,data.narrative);
       else if(data.summary)add(response,'p',data.summary,'summary');
@@ -4326,7 +4326,7 @@
     $('question').maxLength=opAllowed?16000:4000;
     if(!s.busy){
       const label=opAllowed?'Pemilik':isOwner?'Pemilik · Baca saja':'Akses publik';
-      $('status').textContent='Nova AI · '+label;
+      $('status').textContent='Zandila AI · '+label;
     }
     syncFileContext();
   }
@@ -5045,7 +5045,7 @@
     const ack=pickVoiceAck(q,!!s.lastResult);
     if(!ack)return false;
     if(turnId!=null)voiceAckSpokenTurnId=turnId;
-    setVoiceTranscript(ack,{actor:'Nova AI',placeholder:false});
+    setVoiceTranscript(ack,{actor:'Zandila AI',placeholder:false});
     speakText(ack,null,null,{instant:true});
     return true;
   }
@@ -5268,7 +5268,7 @@
     if(!liveInCtx){try{liveInCtx=new AC({latencyHint:'interactive'});}catch(e){liveInCtx=new AC();}}
     if(!liveOutCtx){try{liveOutCtx=new AC({latencyHint:'interactive'});}catch(e){liveOutCtx=new AC();}}
     const chosenVoice=isGeminiVoiceURI(selectedVoiceURI)?geminiVoiceName(selectedVoiceURI):'Aoede';
-    setVoiceTranscript('Menyambungkan suara live dua arah…',{actor:'Nova AI',placeholder:true});
+    setVoiceTranscript('Menyambungkan suara live dua arah…',{actor:'Zandila AI',placeholder:true});
     updateVoiceVisuals();
     const fetchLiveToken=()=>new Promise((resolve,reject)=>{
       gasRun()
@@ -5314,7 +5314,7 @@
     let activeTok=tok;
     const wsDec=typeof TextDecoder!=='undefined'?new TextDecoder('utf-8'):null;
     const liveSys=[
-      'Kamu adalah Nova AI, rekan ngobrol suara dua arah real-time sekaligus asisten bisnis dalam bahasa Indonesia yang sangat natural, hangat, dan langsung seperti berbicara dengan manusia. Pembuat resmimu adalah Adam Putra Aryadi.',
+      'Kamu adalah Zandila AI, rekan ngobrol suara dua arah real-time sekaligus asisten bisnis dalam bahasa Indonesia yang sangat natural, hangat, dan langsung seperti berbicara dengan manusia. Pembuat resmimu adalah Adam Putra Aryadi.',
       '1) JALUR CEPAT (TANPA TOOL & TANPA KALIMAT PENAHAN): Untuk sapaan ("Halo Zandila", "Pagi"), basa-basi, terima kasih, konfirmasi singkat ("oke", "siap"), dan pertanyaan umum di luar data toko, JAWAB LANGSUNG dalam 1-2 kalimat pendek yang natural. DILARANG memanggil cek_database_zandila, DILARANG mengucapkan "sebentar ya aku cek dulu", dan DILARANG menawarkan daftar menu atau bertanya "ada yang bisa dibantu?" berulang kali.',
       '2) JALUR DATA (WAJIB TOOL): HANYA panggil alat cek_database_zandila jika pengguna jelas menyebut atau menanyakan stok, produk (legging, shortpan, benang, karet), barang habis/menipis, mutasi masuk/keluar, barang terlaris, perbandingan tanggal, estimasi restock, ringkasan gudang, transaksi, laporan'+(tok.owner?', atau arsip nota toko':'')+'. Ucapkan kalimat penahan singkat CUKUP SATU KALI sebelum memanggil alat (misalnya "Sebentar ya, aku cek datanya dulu."), jangan diulang.',
       '3) AKURASI MUTLAK: Jangan pernah mengarang atau mengubah angka stok! Selalu baca persis kolom "Stok akhir" dan "Satuan" dari data_baris hasil cek_database_zandila. Jika ada 2-4 kategori/varian yang cocok (misalnya BENANG JAIT dan BENANG OBRAS), WAJIB sebutkan rincian nama kategori dan angkanya satu per satu (bukan hanya total gabungannya), dalam 2-3 kalimat mengalir tanpa mengulang "ada yang bisa dibantu?" atau membacakan menu.',
@@ -5554,7 +5554,7 @@
           }catch(e){return;}
           if(msg.goAway){
             console.info('[Zandila Live] goAway received, reconnecting cleanly');
-            setVoiceTranscript('Menyegarkan koneksi suara live…',{actor:'Nova AI',placeholder:true});
+            setVoiceTranscript('Menyegarkan koneksi suara live…',{actor:'Zandila AI',placeholder:true});
             setTimeout(()=>{if(voiceCallActive&&liveWs===ws){try{ws.close(1000,'goAway');}catch(e){} startGeminiLiveVoice();}},1500);
             return;
           }
@@ -5567,7 +5567,7 @@
             voiceCue('listen');
             // Jarvis-style instant greeting: Zandila menyapa duluan dengan sangat singkat
             try{
-              ws.send(JSON.stringify({clientContent:{turns:[{role:'user',parts:[{text:'(Sesi suara baru tersambung. Sapa pengguna dengan sangat singkat dan natural, maksimal 6 kata, contoh: "Halo, Nova siap. Mau cek apa?". Jangan memanggil alat.)'}]}],turnComplete:true}}));
+              ws.send(JSON.stringify({clientContent:{turns:[{role:'user',parts:[{text:'(Sesi suara baru tersambung. Sapa pengguna dengan sangat singkat dan natural, maksimal 6 kata, contoh: "Halo, Zandila siap. Mau cek apa?". Jangan memanggil alat.)'}]}],turnComplete:true}}));
             }catch(e){}
             // Mic pipeline is already preloaded during WS handshake; ensure started as safety net
             startMicPipeline();
@@ -5623,7 +5623,7 @@
               liveInBuf='';
               liveOutBuf+=sc.outputTranscription.text;
               lastSpokenByZandila=liveOutBuf.trim();
-              setVoiceTranscript(lastSpokenByZandila,{actor:'Nova AI',placeholder:false});
+              setVoiceTranscript(lastSpokenByZandila,{actor:'Zandila AI',placeholder:false});
             }
             const parts=sc.modelTurn?.parts||[];
             for(const pt of parts){
@@ -5698,7 +5698,7 @@
   function speakDataReply(data,btn,onDone){
     const txt=replyToSpeechText(data);
     if(!txt){toast('Tidak ada teks untuk dibacakan.');if(onDone)onDone();return;}
-    if(voiceCallActive)setVoiceTranscript(txt,{actor:'Nova AI',placeholder:false});
+    if(voiceCallActive)setVoiceTranscript(txt,{actor:'Zandila AI',placeholder:false});
     speakText(txt,btn,onDone);
   }
   function stopRecognition(){
@@ -5743,7 +5743,7 @@
     }
     if(mb){
       mb.innerHTML=voiceMuted?SVG_VOL_OFF:SVG_VOL_ON;
-      mb.title=voiceMuted?'Nyalakan suara Nova AI':'Bisukan suara Nova AI';
+      mb.title=voiceMuted?'Nyalakan suara Zandila AI':'Bisukan suara Zandila AI';
       mb.setAttribute('aria-label',mb.title);
       mb.setAttribute('aria-pressed',String(voiceMuted));
       mb.classList.toggle('muted-on',voiceMuted);
@@ -5755,12 +5755,12 @@
     ov.classList.remove('is-listening','is-speaking','is-thinking','is-paused');
     if(voiceSpeaking){
       ov.classList.add('is-speaking');
-      if(sp)sp.textContent='Nova AI';
+      if(sp)sp.textContent='Zandila AI';
       if(ico)ico.innerHTML=SVG_WAVE_SM;
       if(st)st.textContent=liveActive?'Live · berbicara (langsung bicara untuk potong)':'Berbicara · ketuk untuk potong';
     }else if(s.busy||liveToolBusy){
       ov.classList.add('is-thinking');
-      if(sp)sp.textContent='Nova AI';
+      if(sp)sp.textContent='Zandila AI';
       if(ico)ico.innerHTML=SVG_WAVE_SM;
       if(st)st.textContent=liveToolBusy?'Membuka database Sheets…':'Menyiapkan jawaban…';
     }else if(voicePaused){
@@ -5866,7 +5866,7 @@
               if(decision.route==='fast'&&decision.quickReply){
                 setVoiceTranscript(spoken,{actor:'Anda',placeholder:false});
                 const replyTxt=decision.quickReply;
-                setVoiceTranscript(replyTxt,{actor:'Nova AI',placeholder:false});
+                setVoiceTranscript(replyTxt,{actor:'Zandila AI',placeholder:false});
                 if(voiceMuted){
                   voiceRestartTimer=setTimeout(()=>{if(voiceCallActive&&!voicePaused&&!s.busy)startVoiceListening(false,true);},180);
                 }else{
@@ -5905,7 +5905,7 @@
     voiceCallActive=true;voicePaused=false;voiceCollapsed=false;voiceHasRealText=false;
     closeVoiceSettings();
     $('voiceOverlay').hidden=false;$('voiceHint').hidden=true;
-    setVoiceTranscript('Menyiapkan suara live dua arah…',{actor:'Nova AI',placeholder:true});
+    setVoiceTranscript('Menyiapkan suara live dua arah…',{actor:'Zandila AI',placeholder:true});
     updateVoiceVisuals();
     const AC=window.AudioContext||window.webkitAudioContext;
     let preIn=null,preOut=null;
@@ -5944,7 +5944,7 @@
     if(voiceCallActive){
       if(voiceMuted){
         const txt=replyToSpeechText(data);
-        if(txt)setVoiceTranscript(txt,{actor:'Nova AI',placeholder:false});
+        if(txt)setVoiceTranscript(txt,{actor:'Zandila AI',placeholder:false});
         if(!voicePaused&&!s.busy)voiceRestartTimer=setTimeout(()=>{if(voiceCallActive&&!voicePaused&&!s.busy)startVoiceListening(false);},180);
         return;
       }
@@ -5968,7 +5968,7 @@
   };
   $('voiceTestBtn').onclick=()=>{
     voiceMuted=false;updateVoiceVisuals();
-    speakText('Halo, saya Nova AI. Suara dan tempo ini siap menemani analisis stok dan nota tokomu.');
+    speakText('Halo, saya Zandila AI. Suara dan tempo ini siap menemani analisis stok dan nota tokomu.');
   };
   $('voiceSpeedInput').oninput=()=>{
     selectedVoiceRate=Math.min(1.45,Math.max(0.75,Number($('voiceSpeedInput').value)||1.04));
@@ -5980,7 +5980,7 @@
     voiceMuted=!voiceMuted;
     if(voiceMuted){flushLiveAudio();stopSpeaking();}
     updateVoiceVisuals();
-    toast(voiceMuted?'Suara balasan Nova AI dibisukan.':'Suara balasan Nova AI dinyalakan.');
+    toast(voiceMuted?'Suara balasan Zandila AI dibisukan.':'Suara balasan Zandila AI dinyalakan.');
   };
   $('micBtn').onclick=()=>{
     if(s.busy||s.readingFile)return;
@@ -6052,7 +6052,7 @@
     const b=$('voiceCamBadge');if(!b)return;
     const streaming=Boolean(liveCamStream)&&liveActive&&liveSetupReady&&!voicePaused;
     const label=liveCamMode==='screen'?'layar':'kamera';
-    b.textContent=streaming?('LIVE · '+label+' dilihat Nova AI'):(liveActive?'Visual dijeda':'Menunggu suara live…');
+    b.textContent=streaming?('LIVE · '+label+' dilihat Zandila AI'):(liveActive?'Visual dijeda':'Menunggu suara live…');
     b.classList.toggle('idle',!streaming);
   }
   function sendLiveCamFrame(){
@@ -6128,7 +6128,7 @@
     liveCamTimer=setInterval(sendLiveCamFrame,1000);
     setLiveCamBadge();
     updateVoiceVisuals();
-    if(liveActive)toast('Kamera live aktif — arahkan ke soal, nota, atau barang, lalu tanya Nova AI.');
+    if(liveActive)toast('Kamera live aktif — arahkan ke soal, nota, atau barang, lalu tanya Zandila AI.');
   }
   async function startLiveScreen(){
     if(!voiceCallActive)return;
@@ -6165,7 +6165,7 @@
     liveCamTimer=setInterval(sendLiveCamFrame,1000);
     setLiveCamBadge();
     updateVoiceVisuals();
-    if(liveActive)toast('Layar live aktif — buka soal atau aplikasi lain, lalu tanya Nova AI langsung dengan suara.');
+    if(liveActive)toast('Layar live aktif — buka soal atau aplikasi lain, lalu tanya Zandila AI langsung dengan suara.');
   }
   $('voiceCamBtn').onclick=e=>{
     e.stopPropagation();
@@ -6317,7 +6317,7 @@
       toast('⏰ Pengingat: '+text);
       try{
         if(typeof Notification!=='undefined'&&Notification.permission==='granted'){
-          new Notification('Pengingat Nova AI',{body:text});
+          new Notification('Pengingat Zandila AI',{body:text});
         }
       }catch(e){}
     },m*60000);
@@ -6363,7 +6363,7 @@
     const msg=$('fbMessage')?$('fbMessage').value.trim():'';
     const inc=$('fbIncludeCtx')?$('fbIncludeCtx').checked:true;
     return [
-      'Laporan Feedback Nova AI',
+      'Laporan Feedback Zandila AI',
       '- Kategori: '+cat,
       '- Pesan: '+(msg||'(belum diisi)'),
       inc?'- Konteks: '+buildFeedbackContext():'',
@@ -6657,7 +6657,7 @@
         }catch(e){}
       }else{
         const q='Halo, apakah masih butuh bantuan?';
-        setVoiceTranscript(q,{actor:'Nova AI',placeholder:false});
+        setVoiceTranscript(q,{actor:'Zandila AI',placeholder:false});
         if(!voiceMuted)speakText(q);
       }
       resetVoiceIdleWatch(false);

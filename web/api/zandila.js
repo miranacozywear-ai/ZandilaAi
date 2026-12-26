@@ -373,14 +373,14 @@ async function handleRpc(body, env = process.env, fetchImpl = fetch) {
           const histRaw = Array.isArray(reqObj.recentHistory) ? reqObj.recentHistory.slice(-6) : [];
           const histLines = histRaw
             .filter(h => h && typeof h.text === 'string' && h.text.trim())
-            .map(h => (h.role === 'user' ? 'Pengguna: ' : 'Nova AI: ') + h.text.replace(/\s+/g, ' ').trim().slice(0, 280));
+            .map(h => (h.role === 'user' ? 'Pengguna: ' : 'Zandila AI: ') + h.text.replace(/\s+/g, ' ').trim().slice(0, 280));
           const userPrompt = [
             memTxt ? ('Catatan preferensi pengguna:\n' + memTxt) : '',
             histLines.length ? ('Konteks singkat percakapan terakhir:\n' + histLines.join('\n')) : '',
             (histLines.length || memTxt) ? ('Pertanyaan terbaru:\n' + (qStr || 'Halo')) : (qStr || 'Halo')
           ].filter(Boolean).join('\n\n');
           const g = await generateText({
-            system: 'Kamu adalah Nova AI, asisten pribadi cerdas dengan penalaran tajam dan terstruktur dalam bahasa Indonesia. Saat ini mode AI mandiri aktif tanpa koneksi database eksternal, jadi jawab pertanyaan umum, analisis, penulisan, strategi, latihan soal, dan diskusi secara langsung. Jangan mengarang angka stok toko.',
+            system: 'Kamu adalah Zandila AI, asisten pribadi cerdas dengan penalaran tajam dan terstruktur dalam bahasa Indonesia. Saat ini mode AI mandiri aktif tanpa koneksi database eksternal, jadi jawab pertanyaan umum, analisis, penulisan, strategi, latihan soal, dan diskusi secara langsung. Jangan mengarang angka stok toko.',
             prompt: userPrompt,
             modelId: reqObj.modelId,
             thinking: reqObj.thinking || 'medium',
@@ -391,13 +391,13 @@ async function handleRpc(body, env = process.env, fetchImpl = fetch) {
             conversationId: reqObj.conversationId || '',
             revision: Number.isSafeInteger(reqObj.revision) ? reqObj.revision : 0,
             general: true,
-            title: 'Nova AI',
+            title: 'Zandila AI',
             summary: g.text,
             narrative: g.text,
             headers: [],
             rows: [],
             totalRows: 0,
-            source: 'Nova AI · Mode Mandiri',
+            source: 'Zandila AI · Mode Mandiri',
             routeMode: 'Vercel API · ' + g.model + ' (' + (Date.now() - t0) + ' ms)',
             explain: { models: g.attempts, ms: Date.now() - t0, engine: 'vercel-api' }
           };

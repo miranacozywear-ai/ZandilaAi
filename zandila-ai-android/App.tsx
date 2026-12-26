@@ -9,7 +9,7 @@ import {
 } from 'react-native';
 import { WebView } from 'react-native-webview';
 
-const NOVA_WEB_URL = 'https://zandilaai.vercel.app';
+const ZANDILA_WEB_URL = 'https://zandilaai.vercel.app';
 
 export default function App(): React.JSX.Element {
   const webViewRef = useRef<WebView>(null);
@@ -41,7 +41,7 @@ export default function App(): React.JSX.Element {
       <StatusBar barStyle="dark-content" backgroundColor="#eef0ff" />
       <WebView
         ref={webViewRef}
-        source={{ uri: NOVA_WEB_URL }}
+        source={{ uri: ZANDILA_WEB_URL }}
         style={styles.webview}
         javaScriptEnabled
         domStorageEnabled

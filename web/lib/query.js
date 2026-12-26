@@ -216,7 +216,7 @@ const QUERY_STOP_WORDS = new Set([
   'ada', 'adakah', 'apakah', 'gak', 'nggak', 'tidak', 'semua', 'semuanya', 'seluruh', 'total', 'jumlah', 'barang', 'barangnya',
   'produk', 'produknya', 'varian', 'variannya', 'warna', 'warnanya', 'ukuran', 'ukurannya', 'habis',
   'kosong', 'menipis', 'rendah', 'negatif', 'minus', 'kodi', 'pcs', 'dalam', 'satuan', 'ubah', 'konversi',
-  'zandila', 'nova', 'ai', 'toko', 'gudang', 'hari', 'ini', 'itu', 'sekarang', 'saat', 'terbaru', 'update', 'live',
+  'zandila', 'zandila', 'ai', 'toko', 'gudang', 'hari', 'ini', 'itu', 'sekarang', 'saat', 'terbaru', 'update', 'live',
   'bahan', 'baku', 'pakaian', 'shortpan', 'dibawah', 'kurang', 'lebih', 'diatas',
   'per', 'kategori', 'jenis', 'grup', 'kelompok', 'bagian', 'tiap', 'setiap', 'masing',
   'nol', '0', 'estimasi', 'restock', 'restok', 'keluar', 'masuk', 'mutasi', 'riwayat', 'catatan', 'histori', 'history',
@@ -281,7 +281,7 @@ function isCreatorQuestion(q) {
   if (!s) return false;
   if (/\b(?:adam putra aryadi|adam aryadi)\b/.test(s) && /\b(?:siapa|profil|foto|gambar|kenal|developer|pembuat|creator|tentang)\b/.test(s)) return true;
   if (/\b(?:penciptamu|pembuatmu|membuatmu|menciptakanmu|mengembangkanmu|developermu|kreatormu)\b/.test(s)) return true;
-  const target = /\b(?:nova|zandila|copilot|chatbot|ai|sistem|aplikasi|asisten|kamu|anda|lu|lo|ente|you|your|this)\b|\b(?:sistemmu|aimu|aplikasimu|chatbotmu)\b/.test(s);
+  const target = /\b(?:zandila|zandila|copilot|chatbot|ai|sistem|aplikasi|asisten|kamu|anda|lu|lo|ente|you|your|this)\b|\b(?:sistemmu|aimu|aplikasimu|chatbotmu)\b/.test(s);
   const creator = /\b(?:siapa|who|profil|foto|gambar|tunjuk\w*|lihat\w*|kenal\w*|tentang|about|nama)\b/.test(s) && /\b(?:buat\w*|membuat\w*|dibuat\w*|bikin\w*|cipta\w*|menciptakan\w*|mengembangkan\w*|dikembangkan\w*|pencipta\w*|pembuat\w*|kembang\w*|pengembang\w*|merancang|rancang\w*|creator|developer\w*|programmer|founder|created|made|built|developed)\b/.test(s);
   if (target && creator && !/\b(?:stok|laporan|produk|barang|nota|harga|transaksi|benang|karet|legging)\b/.test(s)) return true;
   if (/^(?:siapa(?: sih)? (?:yang )?(?:buat|bikin|ciptain|membuat)|siapa (?:pembuat|pencipta|developer|creator)(?:nya)?|(?:foto|profil|gambar) (?:pembuat|pencipta|developer|creator)(?:nya)?)(?: ya)?$/.test(s)) return true;
@@ -300,7 +300,7 @@ async function queryInventoryDirect(req, isOwner, env = process.env, fetchImpl =
   };
 
   if (isCreatorQuestion(q)) {
-    const msg = 'Nova AI dikembangkan oleh Adam Putra Aryadi.';
+    const msg = 'Zandila AI dikembangkan oleh Adam Putra Aryadi.';
     return {
       ...baseMeta,
       general: true,
@@ -310,9 +310,9 @@ async function queryInventoryDirect(req, isOwner, env = process.env, fetchImpl =
       headers: [],
       rows: [],
       totalRows: 0,
-      creator: { name: 'Adam Putra Aryadi', role: 'Creator of Nova AI' },
+      creator: { name: 'Adam Putra Aryadi', role: 'Creator of Zandila AI' },
       routeMode: 'Vercel API · profil resmi',
-      source: 'Profil Pembuat Nova AI'
+      source: 'Profil Pembuat Zandila AI'
     };
   }
 
@@ -322,7 +322,7 @@ async function queryInventoryDirect(req, isOwner, env = process.env, fetchImpl =
 function isMetaOrConversational(q) {
   const s = String(q || '').trim();
   if (!s) return false;
-  if (/\b(?:bisa\s+(?:gak|ga|gk|ngga|nggak|tidak)|apakah\s+(?:kamu|lu|lo|nova|ai)\s+bisa|(?:kamu|lu|lo)\s+bisa\s+(?:cek|baca|liat|lihat|akses)|fitur\s+apa|cara\s+(?:pakai|pake|cek|menggunakan|gunain))\b/i.test(s)) {
+  if (/\b(?:bisa\s+(?:gak|ga|gk|ngga|nggak|tidak)|apakah\s+(?:kamu|lu|lo|zandila|ai)\s+bisa|(?:kamu|lu|lo)\s+bisa\s+(?:cek|baca|liat|lihat|akses)|fitur\s+apa|cara\s+(?:pakai|pake|cek|menggunakan|gunain))\b/i.test(s)) {
     return true;
   }
   if (/\b(?:itu\s+tadi\s+kenapa|tadi\s+kenapa|kenapa\s+(?:tadi|malah|kok|bisa\s+salah|error|eror|kosong|beda|gak\s+muncul|nggak\s+muncul|salah)|kok\s+(?:tadi|malah|salah|kosong|beda|error|eror))\b/i.test(s)) {
@@ -340,7 +340,7 @@ function isMetaOrConversational(q) {
   if (voiceMode && vr.route === 'ignore') {
     return {
       ...baseMeta,
-      title: 'Nova AI',
+      title: 'Zandila AI',
       summary: vr.quickReply,
       narrative: vr.quickReply,
       headers: [],
@@ -352,10 +352,10 @@ function isMetaOrConversational(q) {
     };
   }
   if ((vr.route === 'fast' && vr.quickReply) && !isPsikotes && !isMetaConv) {
-    const reply = voiceMode ? vr.quickReply : 'Halo! Saya Nova AI, siap bantu cek stok gudang, mutasi barang, analisis bisnis, obrolan bebas, atau latihan soal psikotes. Ada yang mau ditanyakan?';
+    const reply = voiceMode ? vr.quickReply : 'Halo! Saya Zandila AI, siap bantu cek stok gudang, mutasi barang, analisis bisnis, obrolan bebas, atau latihan soal psikotes. Ada yang mau ditanyakan?';
     return {
       ...baseMeta,
-      title: 'Nova AI',
+      title: 'Zandila AI',
       summary: reply,
       narrative: reply,
       headers: [],
@@ -363,22 +363,22 @@ function isMetaOrConversational(q) {
       totalRows: 0,
       general: true,
       routeMode: 'Vercel API · jalur cepat',
-      source: voiceMode ? 'Percakapan suara · jalur cepat' : 'Obrolan umum · Nova AI'
+      source: voiceMode ? 'Percakapan suara · jalur cepat' : 'Obrolan umum · Zandila AI'
     };
   }
   if (vr.route === 'fast' || isPsikotes || (isMetaConv && useAI)) {
     if (!useAI) {
-      return { ...baseMeta, title: 'Nova AI', summary: 'Aktifkan mode AI Gemini untuk obrolan umum dan latihan soal.', headers: [], rows: [], totalRows: 0, general: true, routeMode: 'Vercel API · lokal' };
+      return { ...baseMeta, title: 'Zandila AI', summary: 'Aktifkan mode AI Gemini untuk obrolan umum dan latihan soal.', headers: [], rows: [], totalRows: 0, general: true, routeMode: 'Vercel API · lokal' };
     }
     const complex = isPsikotes || isMetaConv || isComplexReasoning(q);
     // Keep systemInstruction 100% static so Gemini implicit KV prefix cache hits consistently.
     const sysPrompt = isPsikotes
-      ? 'Kamu adalah Nova AI, tutor ahli psikotes, TPA/TIU, logika analitis, deret angka/huruf, silogisme, verbal, dan matematika dalam bahasa Indonesia. ' +
+      ? 'Kamu adalah Zandila AI, tutor ahli psikotes, TPA/TIU, logika analitis, deret angka/huruf, silogisme, verbal, dan matematika dalam bahasa Indonesia. ' +
         'ATURAN WAJIB: (1) Bedah pola/rumus/premis soal secara langkah demi langkah dan verifikasi ulang semua hitunganmu sebelum menyimpulkan. ' +
         '(2) Tulis jawaban akhir yang paling tepat secara tegas. ' +
         '(3) Jelaskan singkat mengapa jawaban itu benar (dan kenapa opsi pengecoh salah bila ada pilihan ganda). ' +
         '(4) Tutup dengan 1 tips cepat agar pengguna bisa mengerjakan soal serupa sendiri saat latihan.'
-      : 'Kamu adalah Nova AI, asisten pribadi cerdas dengan penalaran logis tajam dalam bahasa Indonesia yang terhubung ke Google Sheets live Toko Zandila. ' +
+      : 'Kamu adalah Zandila AI, asisten pribadi cerdas dengan penalaran logis tajam dalam bahasa Indonesia yang terhubung ke Google Sheets live Toko Zandila. ' +
         (voiceMode
           ? (complex ? 'Pecah masalah langkah demi langkah secara ringkas, beri alasan logis yang konkret dan saran paling tepat dalam 3-4 kalimat padat.' : 'Jawab langsung dalam 1-2 kalimat singkat tanpa menawarkan menu atau bertanya "ada yang bisa dibantu?".')
           : 'Pahami maksud pertanyaan dan konteks percakapan sebelumnya dengan tajam. Jawab pertanyaan bebas, diskusi, klarifikasi/keluhan, penulisan, ide, atau analisis secara jelas, natural, dan langsung ke inti. Jika status database live disediakan di prompt, gunakan hanya angka faktual tersebut tanpa mengarang angka baru.');
@@ -394,7 +394,7 @@ function isMetaOrConversational(q) {
     const histRaw = Array.isArray(req.recentHistory) ? req.recentHistory.slice(-6) : [];
     const histLines = histRaw
       .filter(h => h && typeof h.text === 'string' && h.text.trim())
-      .map(h => (h.role === 'user' ? 'Pengguna: ' : 'Nova AI: ') + h.text.replace(/\s+/g, ' ').trim().slice(0, 280));
+      .map(h => (h.role === 'user' ? 'Pengguna: ' : 'Zandila AI: ') + h.text.replace(/\s+/g, ' ').trim().slice(0, 280));
     const userPrompt = [
       liveStatusLine,
       memNote ? ('Catatan preferensi pengguna:\n' + memNote) : '',
@@ -410,7 +410,7 @@ function isMetaOrConversational(q) {
     }, env, fetchImpl);
     return {
       ...baseMeta,
-      title: isPsikotes ? 'Pembahasan Soal · Nova AI' : 'Nova AI',
+      title: isPsikotes ? 'Pembahasan Soal · Zandila AI' : 'Zandila AI',
       summary: g.text,
       narrative: g.text,
       headers: [],
@@ -898,7 +898,7 @@ function isMetaOrConversational(q) {
         Kategori: r.p, Warna: r.v, Satuan: outRows[i][2], 'Stok akhir': outRows[i][3]
       }));
       const g = await generateText({
-        system: 'Kamu Nova AI, asisten analis inventori dengan penalaran tajam. Buat ringkasan bahasa Indonesia yang natural, langsung, dan akurat HANYA dari angka JSON berikut. Jangan mengarang angka atau menyebut harga bila tidak diberikan. WAJIB sebutkan total keseluruhan dan jumlah kategori dari ringkasan_kategori (JANGAN mengira seluruh data hanya berasal dari contoh_baris pertama). Jika ada 2-4 kategori cocok, sebutkan rincian per kategori. ' +
+        system: 'Kamu Zandila AI, asisten analis inventori dengan penalaran tajam. Buat ringkasan bahasa Indonesia yang natural, langsung, dan akurat HANYA dari angka JSON berikut. Jangan mengarang angka atau menyebut harga bila tidak diberikan. WAJIB sebutkan total keseluruhan dan jumlah kategori dari ringkasan_kategori (JANGAN mengira seluruh data hanya berasal dari contoh_baris pertama). Jika ada 2-4 kategori cocok, sebutkan rincian per kategori. ' +
           (complex ? 'Gunakan struktur ringkas: (1) Data fakta per barang, (2) Analisis perbandingan/hitungan, (3) Kesimpulan & prioritas tindakan konkret (stok 0 = habis, 1-5 = menipis).' : 'Jawab padat dalam 2-3 kalimat.'),
         prompt: JSON.stringify({ pertanyaan: q, total: totalText, total_varian: selected.length, total_kategori: kategoriSummary.length, ringkasan_kategori: kategoriSummary.slice(0, 40), contoh_baris: sample, ...(memNote ? { catatan_toko: memNote } : {}) }),
         modelId: req.modelId,

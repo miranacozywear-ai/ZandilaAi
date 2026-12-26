@@ -7,9 +7,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.novaai.app"
+    namespace "com.zandilaai.app"
     defaultConfig {
-        applicationId "com.novaai.app"
+        applicationId "com.zandilaai.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

@@ -11,9 +11,9 @@ node_modules/
 **/.vercel/
 
 # Android / Gradle build outputs
-nova-ai-android/android/.gradle/
-nova-ai-android/android/build/
-nova-ai-android/android/app/build/
+zandila-ai-android/android/.gradle/
+zandila-ai-android/android/build/
+zandila-ai-android/android/app/build/
 *.apk
 *.aab
 *.keystore
