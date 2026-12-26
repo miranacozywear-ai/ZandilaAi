@@ -406,7 +406,7 @@ function isMetaOrConversational(q) {
       prompt: userPrompt,
       modelId: req.modelId,
       thinking: isPsikotes ? 'high' : (complex ? (req.thinking || 'medium') : (req.thinking || 'low')),
-      maxOutputTokens: isPsikotes ? 2500 : (complex ? 1536 : 1024)
+      maxOutputTokens: isPsikotes ? 8192 : (complex ? 6144 : 4096)
     }, env, fetchImpl);
     return {
       ...baseMeta,
